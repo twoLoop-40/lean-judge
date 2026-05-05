@@ -1,0 +1,33 @@
+[package]
+name = "lean-judge"
+version = "0.2.0"
+edition = "2024"
+
+[[bin]]
+name = "lean-judge"
+path = "src/main.rs"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["full", "process"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json"] }
+
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+anyhow = "1"
+thiserror = "2"
+dotenvy = "0.15"
+dashmap = "6"
+uuid = { version = "1", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+async-trait = "0.1"
+tempfile = "3"
+
+# Spec.VerifyVerdict 미러 (Verdict::SorryFree) + Spec 요청 필드 (problem_id) 보존.
+[lints.rust]
+dead_code = "allow"

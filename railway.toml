@@ -1,0 +1,11 @@
+[build]
+dockerfilePath = "Dockerfile"
+# 이 service 가 다시 빌드되어야 하는 변경 — lean-judge/ 하위만 감시.
+# frontend-rs / backend-rs / Specs 변경에는 트리거 안 됨.
+watchPatterns = [
+  "lean-judge/**",
+]
+
+[deploy]
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3

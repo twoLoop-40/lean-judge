@@ -1,0 +1,6 @@
+target/
+.git/
+*.pyc
+__pycache__/
+# Lean build output — Stage 2 가 컨테이너 안에서 처음부터 fetch.
+mathlib-shell/.lake/
