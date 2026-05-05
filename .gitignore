@@ -1,0 +1,14 @@
+# Rust
+/target/
+
+# Lake (Lean 4)
+/.lake/
+/mathlib-shell/.lake/
+
+# IDE
+/.idea/
+/.vscode/
+/.fleet/
+
+# OS
+.DS_Store
